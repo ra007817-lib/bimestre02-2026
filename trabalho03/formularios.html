@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulário de cadastro de fornecedor.">
+  <title>Cadastro de fornecedor</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <main class="container py-4 py-md-5">
+    <form class="row g-3" action="#" method="post">
+      <div class="col-md-6">
+        <label class="form-label" for="nome-fantasia">Nome Fantasia ou primeiro nome</label>
+        <input class="form-control" id="nome-fantasia" name="nome-fantasia" type="text">
+      </div>
+
+      <fieldset class="col-md-6">
+        <legend class="col-form-label pt-0">Pessoa</legend>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" id="pessoa-fisica" name="pessoa" type="radio" value="fisica">
+          <label class="form-check-label" for="pessoa-fisica">Física</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" id="pessoa-juridica" name="pessoa" type="radio" value="juridica">
+          <label class="form-check-label" for="pessoa-juridica">Jurídica</label>
+        </div>
+      </fieldset>
+
+      <div class="col-md-8">
+        <label class="form-label" for="razao-social">Razão</label>
+        <input class="form-control" id="razao-social" name="razao-social" type="text">
+      </div>
+
+      <div class="w-100" aria-hidden="true"></div>
+
+      <div class="col-md-4">
+        <label class="form-label" for="cnpj">CNPJ</label>
+        <input class="form-control" id="cnpj" name="cnpj" type="text" placeholder="00.000.000/0000-00"
+          inputmode="numeric">
+      </div>
+
+      <div class="w-100" aria-hidden="true"></div>
+
+      <div class="col-md-8">
+        <label class="form-label" for="endereco">Endereço</label>
+        <input class="form-control" id="endereco" name="endereco" type="text">
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label" for="bairro">Bairro</label>
+        <input class="form-control" id="bairro" name="bairro" type="text">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label" for="cidade">Cidade</label>
+        <input class="form-control" id="cidade" name="cidade" type="text">
+      </div>
+
+      <div class="col-md-3">
+        <label class="form-label" for="estado">Estado</label>
+        <select class="form-select" id="estado" name="estado">
+          <option selected>Minas Gerais</option>
+          <option>São Paulo</option>
+          <option>Rio de Janeiro</option>
+        </select>
+      </div>
+
+      <div class="col-md-3">
+        <label class="form-label" for="cep">CEP</label>
+        <input class="form-control" id="cep" name="cep" type="text" placeholder="00000-000" inputmode="numeric">
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label" for="telefone">Telefone</label>
+        <input class="form-control" id="telefone" name="telefone" type="tel">
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label" for="celular">Celular</label>
+        <input class="form-control" id="celular" name="celular" type="tel">
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label" for="fax">Fax</label>
+        <input class="form-control" id="fax" name="fax" type="tel">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label" for="contato">Contato</label>
+        <input class="form-control" id="contato" name="contato" type="text">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label" for="email">E-mail</label>
+        <input class="form-control" id="email" name="email" type="email">
+      </div>
+
+      <div class="col-12">
+        <div class="form-check">
+          <input class="form-check-input" id="receber-emails" name="receber-emails" type="checkbox" checked>
+          <label class="form-check-label" for="receber-emails">Receber e-mails de aviso sobre novas licitações</label>
+        </div>
+      </div>
+
+      <fieldset class="col-12">
+        <legend class="col-form-label pt-0">Tipo de empresa</legend>
+        <div class="form-check">
+          <input class="form-check-input" id="microempresa" name="tipo-empresa" type="radio" value="microempresa">
+          <label class="form-check-label" for="microempresa">MICRO EMPRESAS / EMPRESAS DE PEQUENO PORTE</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" id="demais-formas" name="tipo-empresa" type="radio" value="demais-formas">
+          <label class="form-check-label" for="demais-formas">DEMAIS FORMAS DE CONSTITUIÇÃO</label>
+        </div>
+      </fieldset>
+
+      <div class="col-12 text-end">
+        <button class="btn btn-primary" type="submit">Salvar cadastro</button>
+      </div>
+
+      <div class="col-12">
+        <p class="mb-0">ATENÇÃO: Este cadastro não substitui o cadastro de fornecedores do município de São Sebastião do
+          Paraíso.</p>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
