@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guia prático em formato Accordion para usuários iniciantes de Linux.">
+  <title>Linux na prática | Accordion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body class="linux-fundo">
+  <main class="container py-5">
+    <section class="linux-guia mx-auto" aria-labelledby="titulo-guia">
+      <header class="text-center mb-4 mb-md-5">
+        <p class="linux-sobretitulo mb-2">GUIA PARA O DIA A DIA</p>
+        <h1 id="titulo-guia" class="linux-titulo">Linux na prática</h1>
+        <hr class="linux-linha">
+        <p class="linux-introducao mb-0">Conceitos essenciais para usar, administrar e manter um computador Linux com
+          mais segurança.</p>
+      </header>
+
+      <div class="accordion linux-accordion" id="accordionLinux">
+        <article class="accordion-item">
+          <h2 class="accordion-header" id="cabecalho-distribuicao">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#painel-distribuicao" aria-expanded="true" aria-controls="painel-distribuicao">
+              <span class="linux-numero">01</span>
+              <span>Escolhendo uma distribuição Linux</span>
+            </button>
+          </h2>
+          <div id="painel-distribuicao" class="accordion-collapse collapse show" aria-labelledby="cabecalho-distribuicao"
+            data-bs-parent="#accordionLinux">
+            <div class="accordion-body">
+              <p>Uma distribuição reúne o kernel Linux, programas básicos e um gerenciador de pacotes. Para começar,
+                prefira uma opção com boa documentação e atualizações previsíveis.</p>
+              <ul class="linux-lista mb-0">
+                <li><strong>Ubuntu LTS</strong> é indicado para estudo e trabalho porque recebe atualizações de
+                  manutenção por vários anos.</li>
+                <li><strong>Linux Mint</strong> oferece uma transição confortável para quem vem do Windows, com uma
+                  área de trabalho mais familiar.</li>
+                <li><strong>Fedora Workstation</strong> costuma disponibilizar tecnologias recentes e é uma boa escolha
+                  para conhecer o ecossistema do Red Hat.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h2 class="accordion-header" id="cabecalho-arquivos">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#painel-arquivos" aria-expanded="false" aria-controls="painel-arquivos">
+              <span class="linux-numero">02</span>
+              <span>Navegando por arquivos pelo terminal</span>
+            </button>
+          </h2>
+          <div id="painel-arquivos" class="accordion-collapse collapse" aria-labelledby="cabecalho-arquivos"
+            data-bs-parent="#accordionLinux">
+            <div class="accordion-body">
+              <p>O terminal permite localizar e organizar arquivos sem depender da interface gráfica. A pasta pessoal
+                do usuário é representada por <code>~</code>; por exemplo, <code>cd ~/Documentos</code> entra na pasta
+                Documentos da conta atual.</p>
+              <div class="linux-exemplo">
+                <code>pwd</code><span> mostra o diretório atual</span><br>
+                <code>ls -la</code><span> lista arquivos, inclusive os ocultos, com detalhes</span><br>
+                <code>mkdir projetos</code><span> cria a pasta projetos</span><br>
+                <code>cp relatorio.txt ~/Documentos/</code><span> copia um arquivo para Documentos</span>
+              </div>
+              <p class="mb-0 mt-3">Antes de remover algo com <code>rm</code>, confirme o caminho usando
+                <code>ls</code>: no terminal, a exclusão normalmente não passa pela Lixeira.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h2 class="accordion-header" id="cabecalho-pacotes">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#painel-pacotes" aria-expanded="false" aria-controls="painel-pacotes">
+              <span class="linux-numero">03</span>
+              <span>Instalando e atualizando programas</span>
+            </button>
+          </h2>
+          <div id="painel-pacotes" class="accordion-collapse collapse" aria-labelledby="cabecalho-pacotes"
+            data-bs-parent="#accordionLinux">
+            <div class="accordion-body">
+              <p>Use o gerenciador de pacotes da distribuição para instalar software de fontes verificadas. Em Ubuntu,
+                Mint e outras distribuições derivadas do Debian, o <code>apt</code> é a ferramenta mais comum.</p>
+              <div class="linux-comando">
+                <code>sudo apt update &amp;&amp; sudo apt upgrade</code>
+                <span>Atualiza a lista de pacotes e instala as atualizações disponíveis.</span>
+              </div>
+              <p class="mb-0 mt-3">Para instalar um editor de texto, por exemplo, use
+                <code>sudo apt install gedit</code>. O <code>sudo</code> concede privilégios administrativos apenas
+                para aquele comando; use-o quando entender a ação solicitada.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h2 class="accordion-header" id="cabecalho-permissoes">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#painel-permissoes" aria-expanded="false" aria-controls="painel-permissoes">
+              <span class="linux-numero">04</span>
+              <span>Entendendo permissões e propriedade</span>
+            </button>
+          </h2>
+          <div id="painel-permissoes" class="accordion-collapse collapse" aria-labelledby="cabecalho-permissoes"
+            data-bs-parent="#accordionLinux">
+            <div class="accordion-body">
+              <p>Cada arquivo possui permissões para o dono, o grupo e os demais usuários. O resultado de
+                <code>ls -l</code> começa, por exemplo, com <code>-rw-r--r--</code>: o dono pode ler e escrever;
+                grupo e demais usuários podem apenas ler.</p>
+              <div class="linux-exemplo">
+                <code>chmod u+x backup.sh</code><span> permite que o dono execute o script</span><br>
+                <code>chmod 640 notas.txt</code><span> define leitura e escrita para o dono, leitura para o grupo</span><br>
+                <code>chown ana:projeto relatorio.md</code><span> altera dono e grupo do arquivo</span>
+              </div>
+              <p class="mb-0 mt-3">Evite <code>chmod 777</code> como “solução rápida”: ele libera escrita para
+                qualquer usuário e pode expor arquivos indevidamente.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h2 class="accordion-header" id="cabecalho-manutencao">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#painel-manutencao" aria-expanded="false" aria-controls="painel-manutencao">
+              <span class="linux-numero">05</span>
+              <span>Rotina de manutenção e diagnóstico</span>
+            </button>
+          </h2>
+          <div id="painel-manutencao" class="accordion-collapse collapse" aria-labelledby="cabecalho-manutencao"
+            data-bs-parent="#accordionLinux">
+            <div class="accordion-body">
+              <p>Atualizar o sistema e acompanhar o espaço em disco evita muitos problemas antes que eles interrompam
+                o trabalho. Faça cópias dos documentos importantes em um disco externo ou serviço confiável de nuvem.</p>
+              <ul class="linux-lista mb-0">
+                <li><code>df -h</code> mostra o espaço livre nas partições em unidades fáceis de ler.</li>
+                <li><code>systemctl --failed</code> lista serviços que não iniciaram corretamente.</li>
+                <li><code>journalctl -u nome-do-servico</code> exibe os registros de um serviço específico, útil para
+                  investigar falhas.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="linux-rodape text-center mb-0">Clique em um tópico para consultar o conteúdo. Ao abrir outro, o tópico
+        anterior é recolhido.</p>
+    </section>
+  </main>
+
+  <script src="../trabalho03/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

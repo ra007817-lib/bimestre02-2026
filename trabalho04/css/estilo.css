@@ -1,0 +1,177 @@
+.linux-fundo {
+  background-color: #ffffff;
+  color: #212529;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+.linux-guia {
+  max-width: 900px;
+}
+
+.linux-sobretitulo {
+  color: #1f7ac9;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.linux-titulo {
+  color: #333333;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.linux-linha {
+  width: 50px;
+  height: 3px;
+  margin: 1rem auto 1.25rem;
+  background-color: #1f7ac9;
+  border: 0;
+  opacity: 1;
+}
+
+.linux-introducao {
+  max-width: 650px;
+  margin-right: auto;
+  margin-left: auto;
+  color: #5a6470;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.linux-accordion {
+  --bs-accordion-border-color: #d8e7f2;
+  --bs-accordion-border-radius: 0;
+  --bs-accordion-btn-color: #333333;
+  --bs-accordion-btn-bg: #f7fbfe;
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(31, 122, 201, 0.2);
+  --bs-accordion-active-color: #ffffff;
+  --bs-accordion-active-bg: #1f7ac9;
+  --bs-accordion-btn-icon-width: 1rem;
+  --bs-accordion-btn-active-icon: var(--bs-accordion-btn-icon);
+}
+
+.linux-accordion .accordion-item {
+  margin-bottom: 0.75rem;
+  overflow: hidden;
+  border: 1px solid #d8e7f2;
+  border-radius: 0.25rem;
+}
+
+.linux-accordion .accordion-button {
+  gap: 0.9rem;
+  padding: 1rem 1.25rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.linux-accordion .accordion-button:not(.collapsed) {
+  box-shadow: none;
+}
+
+.linux-accordion .accordion-button:not(.collapsed)::after {
+  filter: brightness(0) invert(1);
+}
+
+.linux-accordion .accordion-button::after {
+  transition: transform 0.2s ease-in-out;
+}
+
+.linux-numero {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: #e0f2ff;
+  color: #1f7ac9;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.linux-accordion .accordion-button:not(.collapsed) .linux-numero {
+  background-color: #ffffff;
+  color: #1f7ac9;
+}
+
+.linux-accordion .accordion-body {
+  padding: 1.25rem 1.5rem 1.4rem;
+  color: #4b5560;
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.linux-accordion .accordion-body p:last-child {
+  margin-bottom: 0;
+}
+
+.linux-lista {
+  padding-left: 1.2rem;
+}
+
+.linux-lista li + li {
+  margin-top: 0.45rem;
+}
+
+.linux-accordion code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.2rem;
+  background-color: #edf6fc;
+  color: #14689e;
+  font-size: 0.88em;
+}
+
+.linux-exemplo,
+.linux-comando {
+  padding: 0.9rem 1rem;
+  background-color: #f4fbf3;
+  line-height: 1.9;
+}
+
+.linux-exemplo span {
+  color: #59636e;
+}
+
+.linux-comando {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.linux-comando code {
+  width: fit-content;
+  background-color: #edf6fc;
+  color: #14689e;
+}
+
+.linux-comando span {
+  color: #59636e;
+  font-size: 0.88rem;
+}
+
+.linux-rodape {
+  margin-top: 1.75rem;
+  color: #6b747c;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 575.98px) {
+  .linux-accordion .accordion-button {
+    align-items: flex-start;
+    padding: 0.9rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .linux-accordion .accordion-body {
+    padding: 1rem;
+    font-size: 0.88rem;
+  }
+
+  .linux-exemplo,
+  .linux-comando {
+    padding: 0.75rem;
+  }
+}
